@@ -1,0 +1,26 @@
+{
+  "name": "英語ドリル",
+  "short_name": "英語ドリル",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#d4562a",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
